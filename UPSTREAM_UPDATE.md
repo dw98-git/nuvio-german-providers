@@ -4,25 +4,66 @@
 
 ## Commits
 
-- 3fe86dd hdfilme: migrate to new website layout
+- 234e402 aniworld: switch to new website layout
+- 2589f45 feat(zdf): add new plugin
+- bf02f1f hdfilme: fix crashes when series has no stream sources available
+- 3811024 moflix: set user agent to something that is not cloudflared
+- b98e22b filmfrei: rewrite provider from scratch (new website layout)
 
 ## Changed Kotlin files
+
+### aniworld
+
+- D Aniworld/src/main/kotlin/com/bnyro/Aniworld.kt
+
+### filmfrei24
+
+- M FilmFrei24/src/main/kotlin/com/bnyro/FilmFrei.kt
 
 ### hdfilme
 
 - M HDFilme/src/main/kotlin/com/bnyro/HDFilme.kt
-- M HDFilme/src/main/kotlin/com/bnyro/HDFilmeExtractors.kt
-- M HDFilme/src/main/kotlin/com/bnyro/HDFilmePlugin.kt
+
+### moflix
+
+- M Moflix/src/main/kotlin/com/bnyro/Moflix.kt
+
+### serienstream
+
+- M Serienstream/src/main/kotlin/com/bnyro/Serienstream.kt
+- M Serienstream/src/main/kotlin/com/bnyro/SerienstreamPlugin.kt
+
+### Unmapped / needs review
+
+- A ZDF/src/main/kotlin/com/bnyro/ZDF.kt
+- R ZDF/src/main/kotlin/com/bnyro/ZDFPlugin.kt (from Aniworld/src/main/kotlin/com/bnyro/AniworldPlugin.kt)
+
+## Possible new upstream providers
+
+- ZDF/src/main/kotlin/com/bnyro/ZDF.kt
+
+## Other changed files
+
+- M FilmFrei24/build.gradle.kts
+- M HDFilme/build.gradle.kts
+- M Moflix/build.gradle.kts
+- M Serienstream/build.gradle.kts
+- R ZDF/build.gradle.kts
+- R ZDF/src/main/AndroidManifest.xml
 
 ## Nuvio files to review
 
+- src/aniworld/index.js → likely review target
+- src/filmfrei24/index.js → likely review target
 - src/hdfilme/index.js → likely review target
+- src/moflix/index.js → likely review target
+- src/serienstream/index.js → likely review target
 
 ## Upstream comparison
 
-- Previous: 41e7d9f2283f35aa3ff749dd9f8e73c4e28ea625
-- Current: 3fe86ddf4dc789392cf53f4c66716c17c4fb0f36
-- Compare: https://github.com/Bnyro/GermanProviders/compare/41e7d9f2283f35aa3ff749dd9f8e73c4e28ea625...3fe86ddf4dc789392cf53f4c66716c17c4fb0f36
+- Previous: 3fe86ddf4dc789392cf53f4c66716c17c4fb0f36
+- Current: 234e4021e7c20bb599848e91f67068b2ec004f07
+- Compare: https://github.com/Bnyro/GermanProviders/compare/3fe86ddf4dc789392cf53f4c66716c17c4fb0f36...234e4021e7c20bb599848e91f67068b2ec004f07
 
 ## Porting procedure
 
