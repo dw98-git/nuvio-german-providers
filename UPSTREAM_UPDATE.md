@@ -4,25 +4,89 @@
 
 ## Commits
 
-- 3fe86dd hdfilme: migrate to new website layout
+- baa6a09 kinoking: fix movie playback
+- 94036dd xcine: re-add provider (side up again)
+- 234e402 aniworld: switch to new website layout
+- 2589f45 feat(zdf): add new plugin
+- bf02f1f hdfilme: fix crashes when series has no stream sources available
+- 3811024 moflix: set user agent to something that is not cloudflared
+- b98e22b filmfrei: rewrite provider from scratch (new website layout)
 
 ## Changed Kotlin files
+
+### aniworld
+
+- D Aniworld/src/main/kotlin/com/bnyro/Aniworld.kt
+
+### filmfrei24
+
+- M FilmFrei24/src/main/kotlin/com/bnyro/FilmFrei.kt
 
 ### hdfilme
 
 - M HDFilme/src/main/kotlin/com/bnyro/HDFilme.kt
-- M HDFilme/src/main/kotlin/com/bnyro/HDFilmeExtractors.kt
-- M HDFilme/src/main/kotlin/com/bnyro/HDFilmePlugin.kt
+
+### kinoking
+
+- M KinoKing/src/main/kotlin/com/bnyro/KinoKing.kt
+
+### moflix
+
+- M Moflix/src/main/kotlin/com/bnyro/Moflix.kt
+
+### serienstream
+
+- M Serienstream/src/main/kotlin/com/bnyro/Serienstream.kt
+- M Serienstream/src/main/kotlin/com/bnyro/SerienstreamPlugin.kt
+
+### Unmapped / needs review
+
+- A Xcine/src/main/kotlin/com/bnyro/KinoKisteClub.kt
+- A Xcine/src/main/kotlin/com/bnyro/Movie4k.kt
+- A Xcine/src/main/kotlin/com/bnyro/Streamcloud.kt
+- A Xcine/src/main/kotlin/com/bnyro/XCineBase.kt
+- A Xcine/src/main/kotlin/com/bnyro/XCineExtractors.kt
+- A Xcine/src/main/kotlin/com/bnyro/XCinePlugin.kt
+- A Xcine/src/main/kotlin/com/bnyro/XcineRU.kt
+- A ZDF/src/main/kotlin/com/bnyro/ZDF.kt
+- R ZDF/src/main/kotlin/com/bnyro/ZDFPlugin.kt (from Aniworld/src/main/kotlin/com/bnyro/AniworldPlugin.kt)
+
+## Possible new upstream providers
+
+- Xcine/src/main/kotlin/com/bnyro/KinoKisteClub.kt
+- Xcine/src/main/kotlin/com/bnyro/Movie4k.kt
+- Xcine/src/main/kotlin/com/bnyro/Streamcloud.kt
+- Xcine/src/main/kotlin/com/bnyro/XCineBase.kt
+- Xcine/src/main/kotlin/com/bnyro/XCineExtractors.kt
+- Xcine/src/main/kotlin/com/bnyro/XCinePlugin.kt
+- Xcine/src/main/kotlin/com/bnyro/XcineRU.kt
+- ZDF/src/main/kotlin/com/bnyro/ZDF.kt
+
+## Other changed files
+
+- M FilmFrei24/build.gradle.kts
+- M HDFilme/build.gradle.kts
+- M Moflix/build.gradle.kts
+- M Serienstream/build.gradle.kts
+- A Xcine/build.gradle.kts
+- R Xcine/src/main/AndroidManifest.xml
+- R ZDF/build.gradle.kts
+- A ZDF/src/main/AndroidManifest.xml
 
 ## Nuvio files to review
 
+- src/aniworld/index.js → likely review target
+- src/filmfrei24/index.js → likely review target
 - src/hdfilme/index.js → likely review target
+- src/kinoking/index.js → likely review target
+- src/moflix/index.js → likely review target
+- src/serienstream/index.js → likely review target
 
 ## Upstream comparison
 
-- Previous: 41e7d9f2283f35aa3ff749dd9f8e73c4e28ea625
-- Current: 3fe86ddf4dc789392cf53f4c66716c17c4fb0f36
-- Compare: https://github.com/Bnyro/GermanProviders/compare/41e7d9f2283f35aa3ff749dd9f8e73c4e28ea625...3fe86ddf4dc789392cf53f4c66716c17c4fb0f36
+- Previous: 3fe86ddf4dc789392cf53f4c66716c17c4fb0f36
+- Current: baa6a09bb2d7076a91408c4987a393c6ffc25293
+- Compare: https://github.com/Bnyro/GermanProviders/compare/3fe86ddf4dc789392cf53f4c66716c17c4fb0f36...baa6a09bb2d7076a91408c4987a393c6ffc25293
 
 ## Porting procedure
 
